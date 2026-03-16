@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">LEE SEUNGHWAN</div>
+        <nav>
+            <ul>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#hobby">HOBBY</a></li>
+                <li><a href="works.html">WORKS</a></li>
+            </ul>
+        </nav>
+    </header>   
+
+    <main>
+        <section id="about" class="section about-page-layout">
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="ja">JP</button>
+            </div>
+            
+            <div class="about-left-content">
+                ABOUT<h1 class="my-name" 
+                    data-lang-en="LEE<br>SEUNGHWAN" 
+                    data-lang-ko="이승환" 
+                    data-lang-ja="イ<br>スンファン">
+                    LEE<br>SEUNGHWAN
+                </h1>
+                <p class="about-description" 
+                    data-lang-en="Hello, my name is LEE SEUNGHWAN. I have a deep passion for visual arts and design, and I enjoy bringing my ideas to life through various media such as 3D modeling, graphic design, and video production. I'm always eager to learn and grow by exploring new technologies and creative ways of expression."
+                    data-lang-ko="안녕하세요, 이승환입니다. 예술과 디자인에 깊은 애정을 가지고 있으며, 3D 모델링, 그래픽 디자인, 영상 제작 등 다양한 매체를 통해 아이디어를 실현하는 것을 즐깁니다. 새로운 기술과 창의적인 표현 방법을 탐구하며 끊임없이 배우고 성장하고자 합니다."
+                    data-lang-ja="こんにちは、イ・スンファンです。視覚芸術とデザインに深い情熱を持っており、3Dモデリング、グラフィックデザイン、映像制作など様々なメディアを通じてアイデアを形にすることを楽しんでいます。新しい技術やクリエイティブな表現方法を探求し、常に学び成長したいと考えています。">
+                    Hello, my name is LEE SEUNGHWAN. I have a deep passion for visual arts and design, and I enjoy bringing my ideas to life through various media such as 3D modeling, graphic design, and video production. I'm always eager to learn and grow by exploring new technologies and creative ways of expression.
+                </p>
+                <div class="about-contact-links">
+                    <a href="https://www.instagram.com/faso_lee/" target="instgram_adress">INSTAGRAM</a>
+                    <a href="mailto:kon0052@naver.com" target="mail_adress">MAIL</a>
+                </div>
+            </div>
+            <div class="about-right-visuals">
+                <div class="visual-stack-container">
+                    <div class="visual-stack">
+                        <img src="picture/about/profile_1.jpg" alt="profile_1" class="about-visual active" data-index="0">
+                        <img src="picture/about/profile_2.jpg" alt="profile_2" class="about-visual" data-index="1">
+                        <img src="picture/about/profile_3.jpg" alt="profile_3" class="about-visual" data-index="2">
+                        <img src="picture/about/profile_4.jpg" alt="profile_4" class="about-visual" data-index="3">
+                        <img src="picture/about/profile_5.jpg" alt="profile_5" class="about-visual" data-index="4">
+                        <img src="picture/about/profile_6.jpg" alt="profile_6" class="about-visual" data-index="5">
+                        </div>
+                </div>
+                <div class="visual-pagination">
+                    <span class="current-slide">01</span>
+                    <span>-</span>
+                    <span class="total-slides">05</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobby" class="section">
+            <h2 class="section-title">HOBBY</h2>
+            <div class="hobby-image-grid">
+                
+                <div class="hobby-item">
+                    <img src="picture/hobby/hobby_1.jpg" alt="기타사진">
+                    <div class="overlay">
+                        <h3>GUITAR</h3>
+                        <p data-lang-en='"Playing the guitar is my go-to stress relief from homework. Listener discretion is advised regarding my actual skill level."'
+                           data-lang-ko='"과제를 하다 지치면 기타를 치곤합니다. 실력은 보장 못 합니다."'
+                           data-lang-ja='"課題に疲れた時の現実逃避としてギターを弾いてます。腕前の方は…お察しください（笑）"'>
+                           "Playing the guitar is one of my favorite hobbies."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hobby-item video-item">
+                    <iframe width="100%" height="auto" src="https://www.youtube.com/embed/5wEDc-Gw1Ok?si=8c_Nkf3SE7HNXkZw" allowfullscreen></iframe>
+                    <div class="overlay">
+                        <h3>Guitar Cover</h3>
+                        <p data-lang-en="You can watch guitar cover videos on my YouTube channel! If you're interested, check it out"
+                           data-lang-ko="제 유튜브 채널에서 기타 커버 영상을 보실 수 있습니다! 관심이 있으시다면 확인해 보세요!"
+                           data-lang-ja="私のYouTubeチャンネルでギターカバー動画を見ることができます！興味があればぜひチェックしてみてください。">
+                           You can watch guitar cover videos on my YouTube channel! If you're interested, check it out
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hobby-item">
+                    <img src="picture/hobby/hobby_2.jpg" alt="캠핑 사진">
+                    <div class="overlay">
+                        <h3>CAMPING</h3>
+                        <p data-lang-en="Sometimes I enjoy camping in places surrounded by lush green nature. Though, let's be honest, the main goal is always the BBQ."
+                           data-lang-ko="가끔은 초록색 자연이 풍부한 곳에서 캠핑을 즐기곤 합니다. 제일 중요한 목적은 역시 BBQ지만요."
+                           data-lang-ja="時々、緑豊かな大自然の中でキャンプを楽しんでいます。もちろん、一番の目的はBBQなんですけどね。">
+                           Sometimes I enjoy camping in places surrounded by lush green nature. Though, let's be honest, the main goal is always the BBQ.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hobby-item">
+                    <img src="picture/hobby/hobby_3.jpg" alt="애니메이션 사진"> <div class="overlay">
+                        <h3>ANIME</h3>
+                        <p data-lang-en="I enjoy watching Japanese anime, especially from the 1985–1995 era. I also like recent ones, so if you're interested, please feel free to talk to me!"
+                           data-lang-ko="일본 애니메이션을 보는걸 좋아합니다. 특히 85~95년도 사이의 애니메이션. 최근의 애니메이션도 좋아하니 관심이 있으시다면 부담없이 말걸어주세요."
+                           data-lang-ja="日本のアニメを見るのが好きです。特に85〜95年代のアニメです。最近のアニメも好きなので、興味がある方は気軽に話しかけてください。">
+                           I enjoy watching Japanese anime, especially from the 1985–1995 era. I also like recent ones, so if you're interested, please feel free to talk to me!
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hobby-item">
+                    <img src="picture/hobby/hobby_4.jpg" alt="필름카메라사진">
+                    <div class="overlay">
+                        <h3>PHOTOGRAPHY</h3>
+                        <p data-lang-en="I enjoy photography, especially using film cameras. I love capturing the mysterious charm created by light and coincidence."
+                           data-lang-ko="사진촬영, 특히 필름카메라를 사용합니다. 빛과 우연이 만들어내는 신비로운 매력이 담기는 것을 좋아합니다."
+                           data-lang-ja="写真撮影、特にフィルムカメラを使っています。光と偶然が作り出す神秘的な魅力が写り込むのが好きです。">
+                           I enjoy photography, especially using film cameras. I love capturing the mysterious charm created by light and coincidence.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 LEE SEUNGHWAN. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
